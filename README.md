@@ -13,9 +13,11 @@ An ultra-low-power, event-driven background service for Windows that monitors Wi
 ---
 
 
-<p align="center">
-  <img src="assets/event_architecture.svg" alt="Event-Driven Wi-Fi Auto-Reconnect Architecture" width="92%" />
-</p>
+```mermaid
+flowchart LR
+    A[AutoResetEvent<br/>0% CPU Kernel Sleep] -->|NetworkChange / VPN Drop| B[Check Adapter & SSID]
+    B --> C[Preferred Profile Reconnect<br/>Ghost-Adapter Safe]
+```
 
 ## 🚀 Key Features | ویژگی‌های کلیدی
 
