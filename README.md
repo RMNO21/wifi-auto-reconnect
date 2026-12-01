@@ -12,6 +12,11 @@ An ultra-low-power, event-driven background service for Windows that monitors Wi
 
 ---
 
+
+<p align="center">
+  <img src="assets/event_architecture.svg" alt="Event-Driven Wi-Fi Auto-Reconnect Architecture" width="92%" />
+</p>
+
 ## 🚀 Key Features | ویژگی‌های کلیدی
 
 * ⚡ **Instant Event-Driven Wakeup (Zero Lag):**
